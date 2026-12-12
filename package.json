@@ -21,6 +21,7 @@
     "react-floating-whatsapp": "^5.0.8",
     "react-icons": "^5.5.0",
     "react-multi-carousel": "^1.0.15",
+    "sanity": "^6.28.2",
     "sweetalert2": "^11.26.10"
   },
   "devDependencies": {
