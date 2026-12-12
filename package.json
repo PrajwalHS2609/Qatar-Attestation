@@ -12,6 +12,7 @@
     "@portabletext/react": "^8.0.1",
     "@sanity/client": "^8.17.0",
     "@sanity/image-url": "^2.2.0",
+    "@sanity/vision": "^6.28.2",
     "bootstrap": "^5.3.8",
     "next": "^16.0.10",
     "react": "^19.2.3",
